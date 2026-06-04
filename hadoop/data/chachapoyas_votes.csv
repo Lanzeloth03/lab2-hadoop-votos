@@ -1,0 +1,13 @@
+vote_id,city,region,candidate,party,event_time
+1,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T07:00:00Z
+2,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T07:15:00Z
+3,Chachapoyas,Amazonas,Carlos Ruiz,Green,2026-05-29T07:30:00Z
+4,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T07:45:00Z
+5,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T08:00:00Z
+6,Chachapoyas,Amazonas,Carlos Ruiz,Green,2026-05-29T08:15:00Z
+7,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T08:30:00Z
+8,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T08:45:00Z
+9,Chachapoyas,Amazonas,Carlos Ruiz,Green,2026-05-29T09:00:00Z
+10,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T09:15:00Z
+11,Chachapoyas,Amazonas,Ana Torres,Blue,2026-05-29T09:30:00Z
+12,Chachapoyas,Amazonas,Carlos Ruiz,Green,2026-05-29T09:45:00Z

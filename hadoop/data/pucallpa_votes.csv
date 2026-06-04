@@ -1,0 +1,15 @@
+vote_id,city,region,candidate,party,event_time
+1,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T07:00:00Z
+2,Pucallpa,Ucayali,Carlos Ruiz,Green,2026-05-29T07:10:00Z
+3,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T07:20:00Z
+4,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T07:30:00Z
+5,Pucallpa,Ucayali,Carlos Ruiz,Green,2026-05-29T07:40:00Z
+6,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T07:50:00Z
+7,Pucallpa,Ucayali,Carlos Ruiz,Green,2026-05-29T08:00:00Z
+8,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T08:10:00Z
+9,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T08:20:00Z
+10,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T08:30:00Z
+11,Pucallpa,Ucayali,Carlos Ruiz,Green,2026-05-29T08:40:00Z
+12,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T08:50:00Z
+13,Pucallpa,Ucayali,Carlos Ruiz,Green,2026-05-29T09:00:00Z
+14,Pucallpa,Ucayali,Ana Torres,Blue,2026-05-29T09:10:00Z

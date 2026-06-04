@@ -1,7 +1,51 @@
-region;candidate;votes
-Arequipa;Carlos Ruiz;16
-Arequipa;Ana Torres;9
-Cusco;Ana Torres;13
-Cusco;Carlos Ruiz;7
-Lima;Ana Torres;19
-Lima;Carlos Ruiz;11
+region,candidate,votes
+Amazonas,Ana Torres,8
+Amazonas,Carlos Ruiz,4
+Ancash,Ana Torres,10
+Ancash,Carlos Ruiz,4
+Apurimac,Carlos Ruiz,9
+Apurimac,Ana Torres,4
+Arequipa,Carlos Ruiz,16
+Arequipa,Ana Torres,9
+Ayacucho,Carlos Ruiz,10
+Ayacucho,Ana Torres,6
+Cajamarca,Ana Torres,12
+Cajamarca,Carlos Ruiz,6
+Callao,Ana Torres,16
+Callao,Carlos Ruiz,9
+Cusco,Ana Torres,13
+Cusco,Carlos Ruiz,7
+Huancavelica,Carlos Ruiz,7
+Huancavelica,Ana Torres,3
+Huanuco,Ana Torres,9
+Huanuco,Carlos Ruiz,5
+Ica,Ana Torres,12
+Ica,Carlos Ruiz,6
+Junin,Carlos Ruiz,13
+Junin,Ana Torres,7
+La Libertad,Carlos Ruiz,16
+La Libertad,Ana Torres,9
+Lambayeque,Ana Torres,14
+Lambayeque,Carlos Ruiz,6
+Lima,Ana Torres,19
+Lima,Carlos Ruiz,11
+Loreto,Ana Torres,13
+Loreto,Carlos Ruiz,5
+Madre de Dios,Ana Torres,7
+Madre de Dios,Carlos Ruiz,3
+Moquegua,Carlos Ruiz,8
+Moquegua,Ana Torres,4
+Pasco,Carlos Ruiz,7
+Pasco,Ana Torres,3
+Piura,Carlos Ruiz,15
+Piura,Ana Torres,7
+Puno,Carlos Ruiz,12
+Puno,Ana Torres,5
+San Martin,Ana Torres,11
+San Martin,Carlos Ruiz,5
+Tacna,Ana Torres,11
+Tacna,Carlos Ruiz,4
+Tumbes,Carlos Ruiz,8
+Tumbes,Ana Torres,4
+Ucayali,Ana Torres,9
+Ucayali,Carlos Ruiz,5
