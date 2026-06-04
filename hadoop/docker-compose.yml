@@ -1,0 +1,33 @@
+name: hadoop-vote-counter
+
+# =============================================================================
+# docker-compose.yml - Contenedor único con Hadoop en modo pseudo-distribuido
+#
+# En lugar de usar 4 contenedores separados (NameNode, DataNode, etc.),
+# usamos UN SOLO contenedor que corre todos los daemons de Hadoop internamente.
+#
+# Ventajas para el lab:
+#   - Más simple de levantar y depurar
+#   - Un solo lugar para ver los logs
+#   - Menos uso de memoria
+#   - No hay problemas de comunicación entre contenedores
+#
+# Esto sigue siendo Hadoop REAL con HDFS y MapReduce verdaderos.
+# El modo "pseudo-distribuido" es usado por los propios desarrolladores de Hadoop
+# para pruebas locales.
+# =============================================================================
+
+services:
+
+  vote-mapreduce:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lab2-hadoop-vote
+    ports:
+      - "9870:9870"   # NameNode UI  → http://localhost:9870
+      - "8088:8088"   # YARN UI      → http://localhost:8088
+      - "9864:9864"   # DataNode UI  → http://localhost:9864
+    volumes:
+      # Los resultados quedan accesibles directamente en tu carpeta hadoop/results/
+      - ./results:/results

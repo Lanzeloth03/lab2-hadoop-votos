@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  hdfs-site.xml
+  Configura el sistema de archivos HDFS:
+  - replication=1 porque solo tenemos un DataNode (modo local de lab)
+  - Define dónde el NameNode guarda su metadata
+  - Define dónde el DataNode guarda los bloques de datos
+-->
+<configuration>
+  <property>
+    <name>dfs.replication</name>
+    <value>1</value>
+    <description>Número de réplicas de cada bloque. 1 para modo single-node.</description>
+  </property>
+  <property>
+    <name>dfs.namenode.name.dir</name>
+    <value>file:///hadoop/dfs/name</value>
+    <description>Directorio donde el NameNode almacena su metadata.</description>
+  </property>
+  <property>
+    <name>dfs.datanode.data.dir</name>
+    <value>file:///hadoop/dfs/data</value>
+    <description>Directorio donde el DataNode almacena los bloques de datos.</description>
+  </property>
+  <property>
+    <name>dfs.namenode.safemode.threshold-pct</name>
+    <value>0</value>
+    <description>Desactivamos el modo seguro para el lab (no hay suficientes réplicas).</description>
+  </property>
+</configuration>

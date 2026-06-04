@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  yarn-site.xml
+  Configura YARN (Yet Another Resource Negotiator):
+  - El ResourceManager coordina los jobs
+  - El NodeManager ejecuta los contenedores Map y Reduce
+  - El shuffle service transfiere datos entre mapper y reducer
+  - Desactivamos checks de memoria virtual (común en contenedores Docker)
+-->
+<configuration>
+  <property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+    <description>Servicio auxiliar necesario para que el Reducer lea la salida del Mapper.</description>
+  </property>
+  <property>
+    <name>yarn.nodemanager.aux-services.mapreduce.shuffle.class</name>
+    <value>org.apache.hadoop.mapred.ShuffleHandler</value>
+  </property>
+  <property>
+    <name>yarn.resourcemanager.hostname</name>
+    <value>localhost</value>
+  </property>
+  <!-- Binding explícito a 0.0.0.0 para que Docker pueda hacer el port-forward.
+       Sin esto, YARN escucha solo en 127.0.0.1 dentro del contenedor y el
+       navegador de Windows no puede alcanzarlo. -->
+  <property>
+    <name>yarn.resourcemanager.webapp.address</name>
+    <value>0.0.0.0:8088</value>
+  </property>
+  <property>
+    <name>yarn.nodemanager.vmem-check-enabled</name>
+    <value>false</value>
+    <description>Desactivar el check de memoria virtual (frecuentemente falla en Docker).</description>
+  </property>
+  <property>
+    <name>yarn.nodemanager.pmem-check-enabled</name>
+    <value>false</value>
+    <description>Desactivar el check de memoria física (para labs con recursos limitados).</description>
+  </property>
+  <property>
+    <name>yarn.nodemanager.resource.memory-mb</name>
+    <value>2048</value>
+    <description>Memoria total disponible para el NodeManager (2 GB para el lab).</description>
+  </property>
+  <property>
+    <name>yarn.scheduler.minimum-allocation-mb</name>
+    <value>256</value>
+  </property>
+  <property>
+    <name>yarn.scheduler.maximum-allocation-mb</name>
+    <value>2048</value>
+  </property>
+</configuration>

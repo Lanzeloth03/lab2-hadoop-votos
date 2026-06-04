@@ -1,0 +1,29 @@
+# ── Hadoop ──────────────────────────────────────────────────────────────
+# No subir los datos temporales del DataNode/NameNode (se generan al correr)
+hadoop/hadoop/dfs/
+hadoop/output/
+
+# Los resultados CSV sí se suben (son el output final del proyecto)
+# hadoop/results/  ← NO ignorar, son los entregables
+
+# ── Docker ───────────────────────────────────────────────────────────────
+# Archivos temporales de builds de Docker
+**/.docker/
+
+# ── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# ── Sistema operativo ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp

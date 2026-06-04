@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  core-site.xml
+  Define el sistema de archivos predeterminado: HDFS en localhost.
+  El NameNode escucha en el puerto 9000.
+-->
+<configuration>
+  <property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://localhost:9000</value>
+    <description>URI del sistema de archivos distribuido (HDFS)</description>
+  </property>
+</configuration>
