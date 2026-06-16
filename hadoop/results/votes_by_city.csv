@@ -1,51 +1,51 @@
-city,candidate,votes
-Abancay,Carlos Ruiz,9
-Abancay,Ana Torres,4
-Arequipa,Carlos Ruiz,16
-Arequipa,Ana Torres,9
-Ayacucho,Carlos Ruiz,10
-Ayacucho,Ana Torres,6
-Cajamarca,Ana Torres,12
-Cajamarca,Carlos Ruiz,6
-Callao,Ana Torres,16
-Callao,Carlos Ruiz,9
-Cerro de Pasco,Carlos Ruiz,7
-Cerro de Pasco,Ana Torres,3
-Chachapoyas,Ana Torres,8
-Chachapoyas,Carlos Ruiz,4
-Chiclayo,Ana Torres,14
-Chiclayo,Carlos Ruiz,6
-Cusco,Ana Torres,13
-Cusco,Carlos Ruiz,7
-Huancavelica,Carlos Ruiz,7
-Huancavelica,Ana Torres,3
-Huancayo,Carlos Ruiz,13
-Huancayo,Ana Torres,7
-Huanuco,Ana Torres,9
-Huanuco,Carlos Ruiz,5
-Huaraz,Ana Torres,10
-Huaraz,Carlos Ruiz,4
-Ica,Ana Torres,12
-Ica,Carlos Ruiz,6
-Iquitos,Ana Torres,13
-Iquitos,Carlos Ruiz,5
-Lima,Ana Torres,19
-Lima,Carlos Ruiz,11
-Moquegua,Carlos Ruiz,8
-Moquegua,Ana Torres,4
-Piura,Carlos Ruiz,15
-Piura,Ana Torres,7
-Pucallpa,Ana Torres,9
-Pucallpa,Carlos Ruiz,5
-Puerto Maldonado,Ana Torres,7
-Puerto Maldonado,Carlos Ruiz,3
-Puno,Carlos Ruiz,12
-Puno,Ana Torres,5
-Tacna,Ana Torres,11
-Tacna,Carlos Ruiz,4
-Tarapoto,Ana Torres,11
-Tarapoto,Carlos Ruiz,5
-Trujillo,Carlos Ruiz,16
-Trujillo,Ana Torres,9
-Tumbes,Carlos Ruiz,8
-Tumbes,Ana Torres,4
+city;candidate;votes
+Abancay;Carlos Ruiz;9
+Abancay;Ana Torres;4
+Arequipa;Carlos Ruiz;16
+Arequipa;Ana Torres;9
+Ayacucho;Carlos Ruiz;10
+Ayacucho;Ana Torres;6
+Cajamarca;Ana Torres;12
+Cajamarca;Carlos Ruiz;6
+Callao;Ana Torres;16
+Callao;Carlos Ruiz;9
+Cerro de Pasco;Carlos Ruiz;7
+Cerro de Pasco;Ana Torres;3
+Chachapoyas;Ana Torres;8
+Chachapoyas;Carlos Ruiz;4
+Chiclayo;Ana Torres;14
+Chiclayo;Carlos Ruiz;6
+Cusco;Ana Torres;13
+Cusco;Carlos Ruiz;7
+Huancavelica;Carlos Ruiz;7
+Huancavelica;Ana Torres;3
+Huancayo;Carlos Ruiz;13
+Huancayo;Ana Torres;7
+Huanuco;Ana Torres;9
+Huanuco;Carlos Ruiz;5
+Huaraz;Ana Torres;10
+Huaraz;Carlos Ruiz;4
+Ica;Ana Torres;12
+Ica;Carlos Ruiz;6
+Iquitos;Ana Torres;13
+Iquitos;Carlos Ruiz;5
+Lima;Ana Torres;19
+Lima;Carlos Ruiz;11
+Moquegua;Carlos Ruiz;8
+Moquegua;Ana Torres;4
+Piura;Carlos Ruiz;15
+Piura;Ana Torres;7
+Pucallpa;Ana Torres;9
+Pucallpa;Carlos Ruiz;5
+Puerto Maldonado;Ana Torres;7
+Puerto Maldonado;Carlos Ruiz;3
+Puno;Carlos Ruiz;12
+Puno;Ana Torres;5
+Tacna;Ana Torres;11
+Tacna;Carlos Ruiz;4
+Tarapoto;Ana Torres;11
+Tarapoto;Carlos Ruiz;5
+Trujillo;Carlos Ruiz;16
+Trujillo;Ana Torres;9
+Tumbes;Carlos Ruiz;8
+Tumbes;Ana Torres;4
